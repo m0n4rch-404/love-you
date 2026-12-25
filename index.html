@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For You ❤️</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; color: #fff; text-align: center;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: radial-gradient(ellipse at center, #42152e 0%, #180b20 55%, #090711 100%);
+    }
+    main { width: min(900px, 100%); }
+    h1 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 4rem); font-weight: 500; }
+    p { color: #f5cddd; margin: 0 0 24px; font-size: 1.1rem; }
+    video {
+      display: block; width: 100%; max-height: 75vh; object-fit: contain;
+      border: 1px solid #a94b78; border-radius: 18px;
+      box-shadow: 0 0 45px #d52c7960; background: #050509;
+    }
+    footer { margin-top: 18px; color: #dba9c0; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>For You ❤️</h1>
+    <p>A little something, made with love.</p>
+    <video controls autoplay muted loop playsinline>
+      <source src="love.mp4" type="video/mp4">
+      Your browser does not support video playback.
+    </video>
+    <footer>❤️</footer>
+  </main>
+</body>
+</html>
